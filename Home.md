@@ -10,6 +10,6 @@ Potential Projects List:
 3. Revitalization of existing 3D printers  
 4. Design/layout plans for expanded space  
 5. 3D Printing Queuing Protocol  
-6.  Webcam for 3D Printer  
-7.  ?  
+6.  Webcam for 3D Printer
+7.  Rewiring of ethernet cables
 8.  World Domination  
