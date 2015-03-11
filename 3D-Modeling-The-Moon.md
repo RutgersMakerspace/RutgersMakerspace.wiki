@@ -3,6 +3,7 @@
 ## Project Description:
  Gabe's senior design project and the use Oculus to let people wander in the buildings, and the surface of the moon in Unity3d or Unreal.
 
+## Project Questions
 * Where are the moon should the housing be located?
 * What do we know about the materials that are in that area?
 * Can we take the height-map make the area as details as possible, and then combine know geological information to complement the realism?
