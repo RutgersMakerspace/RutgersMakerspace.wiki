@@ -18,3 +18,4 @@
 * [High resolution stereoscopic data heightmap article](http://www.nasa.gov/mission_pages/LRO/news/lro-topo.html)
 * [Stereo Graphics images from LROC](http://lroc.sese.asu.edu/images)
 * [LROC Quickmap of Moon] (http://target.lroc.asu.edu/q3/)
+* [Potential Normal Map of Moon] (http://www.unmannedspaceflight.com/index.php?showtopic=6281&st=15&p=149151&#entry149151)
