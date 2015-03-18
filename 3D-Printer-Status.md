@@ -19,6 +19,7 @@
 * Reason: Motherboard is fried
 
 ## Makerbot Replicator Dual
-* Status: Out of service
-* Reason: prints off the bed
+* Status: In service
+* Reason: None
+* Extruder Left: Prints off bed, but works fine
 
